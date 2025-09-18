@@ -1,6 +1,6 @@
 # demoRepo
 this is a demo repo
 <br>
-author - ichcha
+author - ichcha (kushwaha)
 <br>
 hey
